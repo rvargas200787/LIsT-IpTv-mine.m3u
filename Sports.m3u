@@ -8,72 +8,24 @@ https://cdn.pontiscloud.com/output/Canal8/playlist.m3u8
 https://cdn.pontiscloud.com/output/ARR2/TelefeRosarioH/playlist.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", TyC Sports (Argentina)
 http://45.226.28.9:8085/Live/18e292ea93b66c65c76707f07c489d61/local-tycsport.playlist.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Unitel HD (Bolivia) | GEO
-https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", SBT (Brazil) | GEO
-https://dai.google.com/linear/hls/event/Gmgmn9icSMOL6TAePageWQ/master.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Chilevisión (Chile) | Bitred OPT-1
-https://iptv.bitred.cl/chv/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Chilevisión (Chile) | InterSur OPT-2
-https://iptv2.intersurtv.cl/CHILEVISION/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Chilevisión (Chile) OPT-3
 http://38.97.240.11:8000/play/a0fe/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Chilevisión (Chile) OPT-4
-http://190.102.247.126:8000/play/a00f/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Chilevisión (Chile) OPT-5
-http://181.79.87.132:8000/play/a0cy/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Caracol (Colombia) OPT-1
-http://181.78.168.37:8000/play/a0dn
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Caracol (Colombia) OPT-2
 http://181.78.168.37:8000/play/a0d3
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Caracol (Colombia) OPT-3
-http://45.70.168.162:8466/play/a00o/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", RCN (Colombia) OPT-1
-http://181.78.168.37:8000/play/a0d2
 #EXTINF:-1 group-title="Mundial Lista WC 2026", RCN (Colombia) OPT-2
 http://45.70.168.162:8466/play/a00p/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Win Sports (Colombia)
 http://45.70.168.162:8466/play/a013/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", FOX (Costa Rica)
-http://201.207.54.159:8000/play/a0as/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Teleamazonas (Ecuador)
 http://181.79.87.132:8000/play/a0bw/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Canal 4 (El Salvador)
 http://132.255.210.69:9000/play/a033/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", FOX (El Salvador)
 http://201.207.54.159:8000/play/a0av/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Canal 7 (Guatemala) OPT-1
-http://201.207.54.159:8000/play/a04i/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Canal 7 (Guatemala) OPT-2
-http://132.255.210.69:9000/play/a031/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Canal 11 TeleOnce (Guatemala) OPT-1
-http://201.207.54.159:8000/play/a03c/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Canal 11 TeleOnce (Guatemala) OPT-2
-http://132.255.210.69:9000/play/a022/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", FOX (Guatemala)
-http://201.207.54.159:8000/play/a0au/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", FOX (Honduras)
-http://201.207.54.159:8000/play/a0ar/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Fuji TV (Primehome)
-https://naori-test.netgenx.site/pxx.php?shk_cid=gd05
-#EXTINF:-1 group-title="Mundial Lista WC 2026", NHK G HD (Primehome)
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01
-#EXTINF:-1 group-title="Mundial Lista WC 2026", NHK BSP4K (Primehome)
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs01
-#EXTINF:-1 group-title="Mundial Lista WC 2026", NTV HD (Primehome)
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd03
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Azteca 7 (México) OPT-1
-http://45.171.64.30:2000/play/a00i/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Azteca 7 (México) OPT-2
 http://38.194.226.190:8000/play/a017/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Azteca Deportes Network (México) OPT-1
-http://38.194.226.190:8000/play/a02r/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Azteca Deportes Network (México) OPT-2
 http://132.255.210.69:9000/play/a018/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Canal 5 (México) OPT-1
-http://45.171.64.30:2000/play/a038/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Canal 5 (México) OPT-2
-http://38.194.226.190:8000/play/a02e/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Canal 5 (México) OPT-3
 http://132.255.210.69:9000/play/a06c/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", FOX (México)
@@ -84,7 +36,16 @@ http://132.255.210.69:9000/play/a06i/index.m3u8
 http://181.79.87.132:8000/play/a0ec/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Telemundo (Puerto Rico)
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", ESPN Mundial | Disney+
-http://148.222.230.144:8000/play/a0f0/index.m3u8
-#EXTINF:-1 group-title="Mundial Lista WC 2026", Dsports 2
-https://tinyurl.com/35hxmhya
+#EXTINF:-1 group-title="Mundial Lista WC 2026", Dsports 
+http://190.7.19.197:232/play/a09i/index.m3u8
+#EXTINF:-1 group-title="Mundial Lista WC 2026",D-SPORTS
+http://190.7.19.197:232/play/a09i/index.m3u8
+http://190.60.37.118:4000/play/a0ch
+#EXTINF:-1 group-title="Mundial Lista WC 2026",DSPORTS 2
+http://190.60.57.58:8000/play/a1a2/index.m3u8
+#EXTINF:-1 group-title="Mundial Lista WC 2026", Dsports+
+http://190.60.57.58:8000/play/a1a3/index.m3u8
+#EXTINF:-1 group-title="Mundial Lista WC 2026", Tigo Sports
+http://45.5.117.3:4000/play/a0as/index.m3u8
+#EXTINF:-1 group-title="Mundial Lista WC 2026", Fox Mundial
+http://45.5.117.3:4000/play/a07b/index.m3u8
