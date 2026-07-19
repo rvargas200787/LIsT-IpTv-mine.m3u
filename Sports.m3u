@@ -39,13 +39,16 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Dsports 
 http://190.7.19.197:232/play/a09i/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026",D-SPORTS
-http://190.7.19.197:232/play/a09i/index.m3u8
+http://oscam281w.ooguy.com:5000/Playlist/finder/playlist.m3u8
 http://190.60.37.118:4000/play/a0ch
 #EXTINF:-1 group-title="Mundial Lista WC 2026",DSPORTS 2
-http://190.60.57.58:8000/play/a1a2/index.m3u8
+http://oscam281w.ooguy.com:5000/Playlist/finder/Deportes/a0h4/index.m3u8?device_id=73c2e21c0fc4
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Dsports+
 http://190.60.57.58:8000/play/a1a3/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Tigo Sports
 http://45.5.117.3:4000/play/a0as/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Fox Mundial
 http://45.5.117.3:4000/play/a07b/index.m3u8
+#EXTINF:-1 group-title="Mundial Lista WC 2026", TUDN MEX
+http://168.228.44.241:9997/play/a09f
+
