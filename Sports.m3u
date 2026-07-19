@@ -39,8 +39,7 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Dsports 
 http://190.7.19.197:232/play/a09i/index.m3u8
 #EXTINF:-1 group-title="Mundial Lista WC 2026",D-SPORTS
-http://oscam281w.ooguy.com:5000/Playlist/finder/playlist.m3u8
-http://190.60.37.118:4000/play/a0ch
+http://oscam281w.ooguy.com:5000/Playlist/finder/Deportes/a0h6/index.m3u8?device_id=73c2e21c0fc4
 #EXTINF:-1 group-title="Mundial Lista WC 2026",DSPORTS 2
 http://oscam281w.ooguy.com:5000/Playlist/finder/Deportes/a0h4/index.m3u8?device_id=73c2e21c0fc4
 #EXTINF:-1 group-title="Mundial Lista WC 2026", Dsports+
