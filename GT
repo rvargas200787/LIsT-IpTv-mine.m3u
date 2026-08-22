@@ -1,370 +1,289 @@
 #EXTM3U
-#1
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/Canal3GT2022.png" ,Canal 3 ChapinTV
-https://alba-gt-chapintv-c3.stream.mediatiquestream.com/index.m3u8
-#2 
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/13/Televisiete_Logo.png",Canal 7 ChapinTV
-https://alba-gt-chapintv-c7.stream.mediatiquestream.com/index.m3u8
-#3
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/Canal3GT2022.png",Canal 3 
-http://45.5.117.3:4000/play/a04j/index.m3u8
-#4
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/CHESTRELLAS.png",LAS ESTRELLAS
-http://181.205.77.118:4849/play/CH112
-#5
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/FOXCHANNEL.png",STAR CHANNEL
-http://168.181.122.234:8000/play/a034/index.m3u8
-#6
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Tigo_Sports_logo.svg/1280px-Tigo_Sports_logo.svg.png" ,Tigo Sports
-http://181.78.105.146:6060/play/a05c
-#7
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/13/Televisiete_Logo.png",Canal 7 
-http://181.78.109.49:8000/play/a043/index.m3u8
-#8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png",Azteca guate   
-http://181.78.105.146:8800/play/a07i
-#9
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Warner_Bros_logo.svg/1965px-Warner_Bros_logo.svg.png",WARNER HD
-http://168.181.122.234:8000/play/a00w/index.m3u8
-#10
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png",Sony
-http://168.181.122.234:8000/play/a00x/index.m3u8
-#11
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Teleonce_%28Guatemala%29.png",Canal 11
-http://45.4.85.213:58001/play/a00k
-#12
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/AXN_Logo_2015.png/800px-AXN_Logo_2015.png" ,AXN
-http://181.78.105.146:6060/play/a04m
-#13  
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Canal13GT2022.png/1200px-Canal13GT2022.png",Canal 13
-http://45.5.117.3:4000/play/a03b/index.m3u8
-#14
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Golden_Edge_Logo_2020.png",Golden Premiere
-http://168.181.122.234:8000/play/a01t/index.m3u8
-#15
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Logo_Univision.svg/1200px-Logo_Univision.svg.png",Univision HD
-http://181.78.105.146:6060/play/a04u
-#16
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Disney_Channel_logo.svg/2560px-Disney_Channel_logo.svg.png",Disney Channel
-http://200.59.188.3:8000/play/a06x
-#17
-#EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/362/350/png-clipart-disney-junior-logo-disney-la-chaine-the-walt-disney-company-graphics-disney-junior-logo-television-text.png",Disney JR
-http://168.181.122.234:8000/play/a037/index.m3u8
-#18
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Nickelodeon_logo_2009.png",Nickelodeon
-http://168.181.122.234:8000/play/a028/index.m3u8
-#19
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Discovery_kids_logo.png",Discovery Kids
-http://181.176.153.106:8090/play/a0eh/index.m3u8
-#20
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/CARTOON_NETWORK_logo.png/640px-CARTOON_NETWORK_logo.png",Cartoon Network
-http://8.242.176.45:1013/play/a01g/index.m3u8
-#21
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Nick-Jr-old-logo.png",Nick Jr
-http://168.181.122.234:8000/play/a02y/index.m3u8
-#22
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/2560px-Cartoonito_-_Logo_2021.svg.png",Cartoonito
-http://45.5.117.182:8000/play/a0ep/index.m3u8
-#23
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/TN23logo2016.png", TN23 Canal 23
-https://alba-gt-chapintv-tn23.stream.mediatiquestream.com/index.m3u8
-#24
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Discovery_Channel_-_Logo_2019.svg/800px-Discovery_Channel_-_Logo_2019.svg.png",Discovery Channel
-http://45.5.117.182:8000/play/a0ju/index.m3u8
-#25
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/2560px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png",CNNE
-http://181.78.105.146:6060/play/a021
-#26
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/1000px-History_Logo.svg.png",History HD
-http://179.1.146.21:8000/play/a03j/index.m3u8
-#27
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/National-Geographic-Logo.svg/2560px-National-Geographic-Logo.svg.png",National Geographic
-http://181.78.109.49:8000/play/a01y/index.m3u8
-#28
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Discovery_Home_%26_Health_logo.svg/1200px-Discovery_Home_%26_Health_logo.svg.png",Home & Health HD
-http://181.78.105.146:6060/play/a040
-#29
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png ",TNT Series HD
-http://45.5.117.182:8000/play/a0jt/index.m3u8
-#30
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Investigation_Discovery_Logo_2018.svg/1200px-Investigation_Discovery_Logo_2018.svg.png ",Discovery ID
-http://181.78.27.128:8000/play/a041/index.m3u8
-#31
-#EXTINF:-1tvg-logo="https://cablego.com.pe/cache/logos256/TRAVELANDLIVING.png",TLC
-http://168.181.122.234:8000/play/a00y/index.m3u8
-#32
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/ECH.png",E! Entertairment HD
-http://181.78.105.146:6060/play/a02e
-#33
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/TELEMUNDO.png",Telemundo
-http://45.5.117.182:8000/play/a0fo/index.m3u8
-#34
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/AandEMUNDO.png",A&E HD
-http://45.5.117.182:8000/play/a0fm/index.m3u8
-#35
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/2560px-TUDN_Logo.svg.png", TUDN
-http://190.185.121.102:58092/play/a00m
-#36
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/ESPN.png",ESPN 
-http://200.59.188.3:8000/play/a02g
-#37
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/ESPN2.png",ESPN 2
-http://190.211.102.42:4000/play/a086/index.m3u8
-#38
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/ESPN3.png",ESPN 3
-http://45.5.117.182:8000/play/a0kg/index.m3u8
-#39
-#EXTINF:-1 tvg-logo="https://cablego.com.pe/cache/logos256/FOXSPORTS.png",ESPN 4  
-http://170.83.242.9:4000/play/a0zp
-#40
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Espn%2B.png",ESPN  +
-http://186.148.178.214:8090/play/a071/index.m3u8
-#41
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Guatevision_2003-logo_simplified.png",Guatevision  
-http://181.78.105.146:6060/play/a01g
-#42
-#EXTINF:-1 tvg-logo="https://1000marcas.net/wp-content/uploads/2020/11/Animal-Planet-Logo.png",Animal Planet
-http://45.5.117.182:8000/play/a0fj/index.m3u8
-#43
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Logo_tlnovelas_feb2019.png",TL novelas
-http://181.78.109.49:8000/play/a06f/index.m3u8
-#44
-#EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/580/710/png-clipart-logo-claro-sports-graphics-vivo-logo-de-claro-text-logo.png",Claro Sports 1 HD
-http://181.78.105.146:6060/play/a05a
-#45
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/1024px-TNT_Logo_2016.svg.png",TNT 
-http://45.5.117.182:8000/play/a0i9/index.m3u8
-#46
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/CinecanalLA.png",CINECANAL
-http://168.181.122.234:8000/play/a035/index.m3u8
-#47
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/1280px-SpaceLogo.svg.png",SPACE 
-http://168.181.122.234:8000/play/a03h/index.m3u8
-#48
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Pasiones_Tv_logo.svg/2560px-Pasiones_Tv_logo.svg.png",Pasiones
-http://200.59.188.3:8000/play/a00x
-#49
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Golden_logo.png",Golden
-http://181.78.105.146:6060/play/a013
-#50
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Cinemax_LA.png/800px-Cinemax_LA.png",CineMax
-http://181.129.198.238:8000/play/a00n/index.m3u8
-#51
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/AMC_logo_2016.png",AMC HD
-http://45.5.117.182:8000/play/a0fn/index.m3u8
-#52
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Logo_Studio_Universal.svg/2560px-Logo_Studio_Universal.svg.png",Studio Universal
-http://181.78.105.146:6060/play/a04b
-#53
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/2560px-FX_International_logo.svg.png",FX HD
-http://45.5.117.182:8000/play/a0fp/index.m3u8
-#54
-#EXTINF:-1 tvg-logo="https://seeklogo.com/images/T/TCM-logo-2867FAA7F2-seeklogo.com.png",TCM
-http://181.78.105.146:6060/play/a014
-#55
-#EXTINF:-1 tvg-logo="https://www.canal27.org/wp-content/uploads/2023/04/Logo-canal-mediano-transp-1024x576.png" ,Canal 27
-https://live.canal27.tv:3882/live/canal27onlinelive.m3u8
-#56
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Telehit_logo_2014.png",TeleHit Musica
-http://45.170.226.214:8008/TELEHIT.m3u8
-#57
-#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/pe_enlace-tbn_m.png",TBN Enlace
-http://181.78.105.146:6060/play/a024
-#58
-#EXTINF:-1 tvg-logo="https://salvatv.net/wp-content/uploads/2022/10/254158.png",Azcorazon
-http://181.78.105.146:6060/play/a01p
-#59
-#EXTINF:-1 tvg-logo="https://www.cablemaster.com.mx/images/Logos/azmundo.jpg",Azmundo
-http://181.78.105.146:6060/play/a02w
-#60
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/Azclic2014.png",AZ click HD
-http://45.5.117.182:8000/play/a0ft/index.m3u8
-#61
-#EXTINF:-1 tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2018/04/canal-antigua.png",Canal Antigua
-http://181.78.105.146:6060/play/a02r
-#62
-#EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2022/09/BabyFirstTV-Logo.png",Baby First
-http://181.78.109.49:8000/play/a03g/index.m3u8
-#63
-#EXTINF:-1 tvg-logo="https://www.babytv.com/app/uploads/2019/12/myBabyTV-Logo-01.png",Baby TV
-http://168.181.122.234:8000/play/a032/index.m3u8
-#64
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ZooMoo_logo.svg/2438px-ZooMoo_logo.svg.png",ZooMoo
-http://179.49.163.34:45000/play/a006/index.m3u8
-#65
-#EXTINF:-1  tvg-logo="https://i.imgur.com/MunCW7j.png",FOX SPORTS 1
-http://181.205.77.118:4849/play/CH22
-#66
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/2015_Fox_sports_logo.svg/1280px-2015_Fox_sports_logo.svg.png",FOX SPORTS 2
-http://181.129.198.238:8000/play/a010/index.m3u8
-#67
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/1280px-Fox_sports_3_logo.svg.png",FOX SPORTS 3
-http://186.148.195.206:8000/play/a00q/index.m3u8
-#68
-#EXTINF:-1 tvg-logo="https://seeklogo.com/images/C/CNN_International-logo-32A54E6066-seeklogo.com.png",CNN Internacional
-http://181.78.105.146:6060/play/a054
-#69
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/56/CanalClaro.jpg",Canal Claro
-http://200.59.188.3:8000/play/a07t
-#70
-#EXTINF:-1 tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/062015/1_57.png",Claro Musica
-http://181.78.105.146:6060/play/a010
-#71
-#EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/580/710/png-clipart-logo-claro-sports-graphics-vivo-logo-de-claro-text-logo.png",Claro Sports 2 HD
-http://181.78.105.146:6060/play/a05a
-#72
-#EXTINF:-1 tvg-logo="https://logodownload.org/wp-content/uploads/2021/05/comedy-central-logo-1.png",Comedy Central
-http://45.5.117.182:8000/play/a0id/index.m3u8
-#73
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/2020_Canal_DHE_logo.svg/2560px-2020_Canal_DHE_logo.svg.png",DHE HD
-http://45.5.117.182:8000/play/a0fs/index.m3u8
-#74
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015_Discovery_theater_HD_logo.svg/2560px-2015_Discovery_theater_HD_logo.svg.png",DISCOVERY THEATHER
-http://181.78.12.119:16123/play/ch09a/index.m3u8
-#75
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/World_Discovery_HD_logo.svg/2560px-World_Discovery_HD_logo.svg.png",Discovery World HD
-http://200.59.188.3:8000/play/a01w
-#76
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f8/DiscoveryChannel%28India%29Logo.png",Discovery Science
-http://190.102.242.130:25461/171465451/1234/82
-#77
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Discovery_Turbo_logo.svg/1200px-Discovery_Turbo_logo.svg.png",Discovery Turbo
-http://177.93.46.163:8000/play/a02c
-#78
-#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/ar_film-arts_m.png" ,Film & arts 
-http://45.5.117.182:8000/play/a0e1/index.m3u8
-#79
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/36/Elgourmetlogo2015.png",El Gourmet
-http://181.205.77.118:4849/play/CH131
-#80
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/de/Concert2015HD.png",Concert Channel
-http://186.148.195.206:8000/play/a07z/index.m3u8
-#81
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/HGTV_Logo.svg/2560px-HGTV_Logo.svg.png",Home Garden Latino
-http://181.78.105.146:6060/play/a006
-#82
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ce/%C2%A1HOLA%21TVlogo.jpg",HOLA! TV HD
-http://181.78.105.146:6060/play/a008
-#83
-#EXTINF:-1 tvg-logo="https://findlogovector.com/wp-content/uploads/2019/03/golf-channel-logo-vector.png",Golf Channel HD
-http://181.78.105.146:6060/play/a02p
-#84
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lifetime_logo17.svg/1024px-Lifetime_logo17.svg.png",LIFE TIME
-http://181.78.105.146:6060/play/a01u
-#85
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/Cinelatino_logo.png",Cine Latino
-http://45.5.117.182:8000/play/a0j5/index.m3u8
-#86
-#EXTINF:-1 tvg-logo="https://4.bp.blogspot.com/-N2JWj9sGY3g/VM0ud4XFH6I/AAAAAAAAACI/d_CFWzH9pVQ/s1600/europaeuropa.png",Europa HD
-http://45.5.117.182:8000/play/a0fq/index.m3u8
-#87
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/59/EWTN_Logo_Deutschland.png",EWTN
-http://181.78.105.146:6060/play/a025
-#88
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/History2Logo2019.png",H2
-http://181.78.105.146:6060/play/a00t
-#89
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/512px-HBO_logo.svg.png",HBO
-http://45.5.117.182:8000/play/a0e8/index.m3u8
-#90
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/HBO2_logo.png",HBO2
-http://179.1.146.21:8000/play/a031/index.m3u8
-#91
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/HBO_Family_logo.png/640px-HBO_Family_logo.png",HBO Family
-http://177.53.155.236:8000/play/a01u/index.m3u8
-#92
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/HBO_Plus.png/640px-HBO_Plus.png",HBO Plus
-http://45.5.117.182:8000/play/a0ea/index.m3u8
-#93
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/1200px-HBO_Xtreme.svg.png",HBO XTREME
-http://181.78.105.146:6060/play/a00l
-#94
-#EXTINF:-1 tvg-logo="https://logodownload.org/wp-content/uploads/2021/03/paramount-plus-logo-1.png",Paramount 
-http://168.181.122.234:8000/play/a03t/index.m3u8
-#95
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/Universal_Cinema_2021.png",UNIVERSAL CINEMA
-http://181.78.105.146:8800/play/a05f
-#96
-#EXTINF:-1 tvg-logo="http://oramnbeta.x10.bz/Canales/Universal_Comedy.png",UNIVERSAL COMEDY
-http://181.78.105.146:8800/play/a06b
-#97
-#EXTINF:-1 tvg-logo="http://oramnbeta.x10.bz/Canales/Universal_Crime.png",UNIVERSAL CRIME 
-http://181.78.105.146:6060/play/a03s
-#98
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Universal_Premiere_2021.png",UNIVERSAL PREMIERE 
-http://45.5.117.182:8000/play/a0ig/index.m3u8
-#99
-#EXTINF:-1 tvg-logo="http://oramnbeta.x10.bz/Canales/universal-premiere.png",UNIVERSAL PREMIERE O 
-http://181.78.105.146:6060/play/a03q
-#100
-#EXTINF:-1 tvg-logo="http://oramnbeta.x10.bz/Canales/universal-reality.png",UNIVERSAL REALITY 
-http://181.78.105.146:6060/play/a03r
-#101
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/1021px-Sony_Movies_Logo.svg.png",Sony Movies HD
-http://45.5.117.182:8000/play/a0fr/index.m3u8
-#102
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/MTV_Logo.svg/2560px-MTV_Logo.svg.png",MTV
-http://181.205.77.118:4849/play/CH96
-#103
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/MTV_80s_%282020%29.png",MTV 80s
-http://181.78.105.146:6060/play/a01x
-#104
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/MTV_00s_remaster.png",MTV 00s 
-http://181.78.105.146:8800/play/a066
-#105
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/MTV_Hits_2017_logo.svg/2089px-MTV_Hits_2017_logo.svg.png",MTV Hits
-http://181.78.105.146:8800/play/a047
-#106
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Multipremier_logo.svg/2560px-Multipremier_logo.svg.png",Multipremier
-http://179.49.163.34:45000/play/a016/index.m3u8
-#107
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/Star-TVE-logo.png",Star TVE 
-http://200.59.188.3:8000/play/a025
-#108
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Logo_RCN_Televisi%C3%B3n.png",RCN 
-http://181.78.24.187:8006/play/a0bk/index.m3u8
-#109
-#EXTINF:-1 tvg-logo="https://photos.live-tv-channels.org/tv-logo/rhema-tv-9071-150x112.jpg",RHEMA TV
-http://45.5.117.182:8000/play/a0jg/index.m3u8
-#110
-#EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/797/402/png-clipart-multimedios-television-television-channel-monterrey-music-logo-television-logo.png",Multimedios
-http://45.5.117.182:8000/play/a0dy/index.m3u8
-#111
-
-#112
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7df2f1_1e3c21cc82db4e75a4f579b8454c17b1.png/v1/fill/w_212,h_168,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/7df2f1_1e3c21cc82db4e75a4f579b8454c17b1.png",La voz de Maria
-http://45.5.117.182:8000/play/a0iy/index.m3u8
-#113
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_M%C3%A1s_Chic_%28canal_de_televisi%C3%B3n%29.svg/2560px-Logo_M%C3%A1s_Chic_%28canal_de_televisi%C3%B3n%29.svg.png",Mas Chic
-http://200.115.120.1:8000/play/ca021/index.m3u8
-#114
-#EXTINF:-1 tvg-logo="https://elsembradorministries.com/esne_deployment/images/logo_azul.png",Sembrador
-http://45.5.117.182:8000/play/a01v/index.m3u8
-#115
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/TBS_logo_2016.svg/1280px-TBS_logo_2016.svg.png",TBS
-http://181.78.105.146:8800/play/a043
-#116
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/Semillitas2011.png",SEMILLITAS
-http://168.181.122.234:8000/play/a01z/index.m3u8
-#117
-#EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/983/788/png-transparent-teennick-nickelodeon-television-channel-television-show-nickcom-television-text-orange.png", Teen Nick HD
-http://45.5.117.182:8000/play/a0fg/index.m3u8
-#118
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/Logotipo_de_TV_Chile_%282016-2020%29.png",TVChile
-http://200.115.120.1:8000/play/ca070/index.m3u8
-#119
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Sun_Channel_logo.svg/1200px-Sun_Channel_logo.svg.png",Sun Channel
-http://186.167.80.82:8126/play/a0ct/index.m3u8
-#120
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ab/RCN_Novelas_logo_2019.png",RCN Novelas
-http://168.181.122.234:8000/play/a024/index.m3u8
-#121
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ab/Syfylogo.png",SyFy
-http://45.5.117.182:8000/play/a0hs/index.m3u8
-#122
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Tooncast_logo.svg/2560px-Tooncast_logo.svg.png",Tooncast
-http://45.5.117.182:8000/play/a0hm/index.m3u8
-#123
-#EXTINF:-1 tvg-logo="http://x.playerlatino.live/tycsports.png",Tyc Sports
-http://186.148.195.206:8000/play/a04u/index.m3u8
-
+#EXTINF:-1 group-title="🏆 | DISNEY + ✅",ESPN
+http://zonacero.lat:8080/cnh3dmFXNnlZMXF6YXI5SmZseS9BM1lvS0RoaFRhOEFWTW1DUWppWlR5ST0
+#EXTINF:-1 group-title="🏆 | DISNEY + ✅",ESPN 2
+http://zonacero.lat:8080/NFV0enY5ZGxhOWQwTXhkZ0J4alBZaTg1QUpWS0xMMFAwdkxSMm9wdjk1ST0
+#EXTINF:-1 group-title="🏆 | DISNEY + ✅",ESPN 3
+http://zonacero.lat:8080/TjdmaHRMenVMUU9UTHlXYjBRekx6aGZ0OFZsOU9iZ1psNHR2N3NQQTg4WT0
+#EXTINF:-1 group-title="🏆 | DISNEY + ✅",ESPN 4
+http://zonacero.lat:8080/aDNuYTgyRWh2UFNjSVU1WlY3UFJEZ3V0TUVlL29CaGxPQUVYdWJsMlBXYz0
+#EXTINF:-1 group-title="🏆 | DISNEY + ✅",ESPN 5
+http://zonacero.lat:8080/ME9aYzhZRGJJL2NKejlBMGNoUjNDYjFKNHlNUlR2aFVZVk5lSUdIeGtWZz0
+#EXTINF:-1 group-title="🏆 | DISNEY + ✅",ESPN 6
+http://zonacero.lat:8080/eDFGRkpVS1diM3JyRDN5MHJpZ3draUVYT3FJdDVsQ3g1b29oV2FFVk0rST0
+#EXTINF:-1 group-title="🏆 | DISNEY + ✅",ESPN 7
+http://zonacero.lat:8080/bDA1TEpZNEFLODZvQjlmcFpQd0dISW5PMjg4b3JMWVNaK0oxai8vdjlQWT0
+#EXTINF:-1 group-title="🏆 | DISNEY + ✅",ESPN PREMIUM AR
+http://zonacero.lat:8080/OFpHbmFtYVJ3cjlGWjB6R08xRkpFdTlJQWNKWmlVOTBLSisvTHhGaktOcz0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN
+http://zonacero.lat:8080/T2FwMDl1VEtlaWVRRjZjMXNYSmZBQUpCYXN3UEZ4VFMzR1RaNE9DemdkRT0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN HD
+http://zonacero.lat:8080/dDRNOUFOSHVnN3FneElKcWNIc3lleE9oUnI1ZkJtdC9zTGx3VVMwVWgxMD0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN 2
+http://zonacero.lat:8080/cmY5VWpMaUJQelRzMTRvSlFuQ0ZDQmIyNmpwVUlKcHRySTREUG1Zd05VND0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN 2 HD
+http://zonacero.lat:8080/NHd4TlhPWWd5amNzYVJhNThScUVlSFBlUHZCbW5JZjJyclZvZXBYc1Fadz0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN 3
+http://zonacero.lat:8080/MTFpazRSSmVFaGRGMXFORE81aDYwdlB2WlhpaTBlNzU2eHVFRFgwZnlSUT0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN 3 HD
+http://zonacero.lat:8080/TmI4ekk5Q2JNek80b2t5VzdEd2NXVWJlWDMyTm5Ka0xVZ0pBcUlFc0I0bz0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN 4
+http://zonacero.lat:8080/bmhwOFFSdWkzbEhXK3ByU1R4ejdSVS9EbXRtNi8wVHJ3c1l6K0x4MmtWND0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN  4 HD
+http://zonacero.lat:8080/WmpoVkdCb2hZeVhSUzk4M2g4L3JWZXBCaVdMWXVVcEhPWXFnLzNEZFp3ST0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN 5  HD
+http://zonacero.lat:8080/WUxOdkhKUXQ2OTNZZUl6WGpFQ3RBR0tEV2pNVzdKalM2TXFxQWJEWHh3MD0
+#EXTINF:-1 group-title="🏆DISNEY + GUATEMALA ⚽",ESPN 6 HD
+http://zonacero.lat:8080/eHNpRTJlVjJaWCt1d3RFcVJFVzRaSEdENFNXUHk4Sy93cGJUWkJoWG4xWT0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",LA LIGA OPC 1
+http://zonacero.lat:8080/UVd1QVU2WHFIK1JFQkZNQUhXWjQ5bE9NbGZuRjRyRkR2aTc3aXVVTHBDTT0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",LA LIGA OPC 2
+http://zonacero.lat:8080/MGo1R1dNS3NoV01mY3RSc3hMVGhCZzIrU3Q1QjFZZ0JaWUgzMEo0Z2pMRT0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",LIGA DE CAMPEONES OPC 1
+http://zonacero.lat:8080/RGl0MENwdDZTMS9odXdUdjBlRm9rZS9WaUZ6QVBjT0JFWnJBZ3lLTWlUQT0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",LIGA DE CAMPEONES OPC 2
+http://zonacero.lat:8080/UmxqKzlaK1dtcENzanZDM2RMb2ZIaVVVcnNrQUNWRUpCMXRrWk95L2xXYz0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",MOVISTAR DEPORTES OPC 2
+http://zonacero.lat:8080/OWo2c3F5RW1YNGxNSmQ0dE1memVSVlpReTUyN241K3NYbUUySU1IclpnUT0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",MOVISTAR DEPORTES OPC 1
+http://zonacero.lat:8080/TmJqeDF4WVVCK1NyWnI5Z01FREhCMG1kbVl5eFlTWFFLeWJtUDMyaWFwTT0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",GOL PLAY
+http://zonacero.lat:8080/Y2JNSDIwWEtYVkVqR0dBV1NSb2lXaFhZcnI5b0FOK1pvQis4L3p3M2Rlbz0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",LIGA HYPERMOTION
+http://zonacero.lat:8080/dmZNQ0ZUM0JFMkR4UzBlYmNobkdGQ2FyV2tOaGY0Mk1RVk5ZeXZoNDM5TT0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",# VAMOS OPC 2
+http://zonacero.lat:8080/SEM0dXlJODBxQVFtcGFNcjk2WVFPY2QySEg3VlJhcWtFc2V5T2dNdmtZUT0
+#EXTINF:-1 group-title="⚽ LA LIGA 📺",# VAMOS OPC 1
+http://zonacero.lat:8080/MUttNnd0aXFGeUIzNXNGcVY4VXZHdVk2ckZOWHFWN3NSVHlCMTNZbjBTZz0
+#EXTINF:-1 group-title="✅ LIGA MX",MX | T_UDN MX ᴴᴰ
+http://zonacero.lat:8080/Q2xTUmxsSi8yYzdhM0YwS2V0N0p3Sm0rMWk1UFhJR1lESEF0dEdWVGZITT0
+#EXTINF:-1 group-title="✅ LIGA MX",MX | T_UDN USA ᴴᴰ
+http://zonacero.lat:8080/cEhYMFlub0pQY29mVXdYYy8rcHEvZGpOZU5GdXdIVkVkUDFYMEFMSnBqVT0
+#EXTINF:-1 group-title="✅ LIGA MX",MX | FOX SPORTS PREMIUM ᴴᴰ
+http://zonacero.lat:8080/a25TYXBCUkZQNXUrV01zbFVOT3JJcjg1bFBKaFF2ZXl1dVRxUEpGb1VpZz0
+#EXTINF:-1 group-title="✅ LIGA MX",MX | FOX SPORTS MX ᴴᴰ
+http://zonacero.lat:8080/c1NDT0N1OE5CYW5QOElFYzIzdVRYbHAxRjRKekFHVklkenpaQS9kZ3lUaz0
+#EXTINF:-1 group-title="✅ LIGA MX",MX | FOX DEPORTES ᴴᴰ
+http://zonacero.lat:8080/WFJmQzNsM1lPL0JYWFNCbUE5R1k2Mnp3RnVmbnVFNmdjQWtkRHV5L3VGVT0
+#EXTINF:-1 group-title="✅ LIGA MX",MX | CLARO SPORTS ᴴᴰ
+http://zonacero.lat:8080/WDg3aEN6dGhBMVEzNGNncUpSR1JJaHVJcE9scWdxVU9zMlBjeUE2bzRUTT0
+#EXTINF:-1 group-title="✅ LIGA MX",MX | FOX DEPORTES
+http://zonacero.lat:8080/RmdFRGJGM0RIUXpyNHN4K0loLzFWdXhJYmxrbUFZTUM5Wmg4OVRrRXpUYz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",WWE Network
+http://zonacero.lat:8080/TzlJeVZUN0djNWVGd0hsNDF2WVBBZ3Y3THJ5RlhvRVlOemdPTllMYVViMD0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",WWE Channel
+http://zonacero.lat:8080/WVpFMXN5V3lvQWZWV0VwUys5N3NvMUlZT2ZpL2JkM0M3S2JYT3hNUFVhaz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",WWE SMACKDOWN (SOLO EVENTOS)
+http://zonacero.lat:8080/UndGOG5kRThpeWJqZlUzMTFueUsyOTl6M2YrOStRT1RvNzEzNjJLcTE0az0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",WWE RAW (SOLO EVENTOS)
+http://zonacero.lat:8080/TjM5VEhEUndKb09aS0ptamkybkdxYUFPZjNkOFB4emcxbG5wMkIzWUZpRT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",Voley libre tv
+http://zonacero.lat:8080/bGVFNE03K2JrNFNRSjNwK3ppZkRvMkpXZXA0ZExhcVY3RHZ1UitBajk5RT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",ADRENALINA SPORTS HD
+http://zonacero.lat:8080/bW5reGVaTE1TUkJubDVueWxyVzJzRnh5SnlVMGJnVlNhbHB3UU9EbDQyUT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",BEIN SPORTS Ñ HD
+http://zonacero.lat:8080/b1I0bmFraGlwTS81d1JIaDRjRjJ3QVArK0h6ZTJ4NitQN01FdERlWVFzST0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",BEIN SPORTS  Ñ HD
+http://zonacero.lat:8080/NHVkVjY0QzhTMkxuSkdZSndPLzRScHpKNVBGdDJTZG9MR3Z6YnlKeUZHaz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",CLARO SPORTS
+http://zonacero.lat:8080/Y2pLR3VNMDlNQ0REKzc1SzhEVFo5dUFqM0FoM1BBMFRDaHA2MDBRT1NxND0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",EUROSPORT 1 HD
+http://zonacero.lat:8080/MWVOclJrZC8rMWpwdE11VDBUU0RiU3U3a1JmdGdUQk1RR20rSmFnOTZzUT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",EUROSPORT 2 HD
+http://zonacero.lat:8080/RmhKcE1yOWNqKzRGRDRXNnltb3RhR1I5RTBzLzZRS3BvV1Y0ZnQyTXJtYz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",FOX SPORTS
+http://zonacero.lat:8080/UWVLWWV1aWlRTWpLRUZsRTdDMmtORVhPd0tweW1wUjlNVXZqbGV0Witiaz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",FOX SPORTS 2
+http://zonacero.lat:8080/TGdNUm83Uitua1dBSTJyclNhbDFtakJ3bmNSbTIvTVhTNjRadTZYbHBsRT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",FOX SPORTS 3
+http://zonacero.lat:8080/a1VGbVJ0bXFZTjlyT2I1azQ1Q1NsYlcrS1RqQVFJblpOTC9oajlSYlJjWT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",GOL TV LATINOAMERICA
+http://zonacero.lat:8080/WHhZSWNmVnF3Mmo2U1o0cExWZDZ0OWZQdmwzS0xoVncyb2l1QWZmNWJIUT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",GOLF CHANNEL
+http://zonacero.lat:8080/Qk43bCtYWlVoRXFBaTBqYzdhTzgxNXprYmx6VnFSR1dmWDd1WGdQcjM5MD0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",RED BULL TV
+http://zonacero.lat:8080/UnVNRCtGN0VFMEJMaWxDR05VK09qRHVITTA2UnhZQ1R1YjZ6dDJQMmhpND0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",SKY SPORTS HD
+http://zonacero.lat:8080/b0s2VFlMa2hQMGlGQUw3NFFpcGpRc2pBYTJmUEQxekJqUXc3YmJKRWNvWT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",TENNIS CHANNEL
+http://zonacero.lat:8080/TGlxUXZYOWVrOFZxaXo4aFBuT2xmcDA2a3M1WVBUKzI1bGZVSEZVNDlpQT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",TNT SPORTS
+http://zonacero.lat:8080/NHM3bTIvYlZiMmtJMDlEYVAydTBTVGpHeDdJcjg4NXV3NXk3RUUyaFYxMD0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",TVC DEPORTES HD
+http://zonacero.lat:8080/aXBRam4rWU92cyt2aDNWaU8xNEpwckd5b1hnMHhkSkM1dTYxc0lVNzBVTT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",UFC HD
+http://zonacero.lat:8080/WXBHYWZxWXovbEgwR1JqOE01SXFzMVdEalVBZEh4TVdTT1EvVEV5RWNnaz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",TYC SPORTS HD
+http://zonacero.lat:8080/dW9uak16dU8zaGpteTliMEU2YVZNdVRubm5UTFExdWZVYSs3RUxNTzEvbz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",DSPORTS
+http://zonacero.lat:8080/dm9ZWVZKSmlhdmlPZUk0bzhiTTF6SEdqWlpaRTYzV2w0UjJBTEFTQzgrRT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",DSPORTS 2 HD
+http://zonacero.lat:8080/azBwSWdWa2UvdFVVdmZUYTVqdWg2aHVuS0ZoR2tmb3FwR0lUenFMb1ZkYz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",DSPORTS + HD
+http://zonacero.lat:8080/S3BEUEFQVUV3QjB2U3E1ajFrSTB6cWlYM1R1UU1IV1A4OHFGRXpwbHhJND0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",DSPORTS FIGHT
+http://zonacero.lat:8080/VDJEUUJvc1ZjOTJpb01oR1M2T3cyN1c0TzlZbHhxQnFiMVExc2RVaTBHQT0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",VIX HD
+http://zonacero.lat:8080/Vmp6aUpjdW5vaUNETmdRTk1tcUt1REsvcVNjN1J5ckdpejRuUGVGeVhBYz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",WWE NETWORK HD
+http://zonacero.lat:8080/SDRRc25xeE8rcFNuRXlVMWV4LzJiRVIvK1ZkamNwMk5kL2Nxc0RSMmR3bz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",FOX SPORTS
+http://zonacero.lat:8080/WUFXZWlSMUdpcHg3ejFHV1dVc3kwVnFHZVNpa0ZYQzUvcHhjdmwvQzVWND0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",FOX SPORTS 2
+http://zonacero.lat:8080/allIRmIraWE5VWZQSGZRTWI3eGpxdWxmUVdWYTBUREg1QmhPbWZMRjNZMD0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",FOX SPORTS 3
+http://zonacero.lat:8080/V0p1dXFHVUJ4RVVydFV1b256TEQyMlFSSURNY0pFcnpvTXJPMGxSTTFGaz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",LAT: GOLF CHANNEL LATINOAMERICA ©️
+http://zonacero.lat:8080/NG90bzBYcCtxS0FEbFFQaitxY0pjRzc0VFBZZFJiQnRnRnRvZjJZQW5Udz0
+#EXTINF:-1 group-title="⚽ | DEPORTES PREMIUM HD - SD",Sky Sports Golf HQ
+http://zonacero.lat:8080/Y1I4NUdXUmF5WmJHY1RQQjBTcWQxV0dQUzFrdzgzT3U2aWhwd2ZxenlJND0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",✦●✦ ARGENTINA DSPORTS ✦●✦
+http://zonacero.lat:8080/MkpFZG9JbDRkVzZxZlNnUzZJZ2RCWFQ1MDYvNExxZmZjRWhabmtvR2UzND0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports | AR ❆
+http://zonacero.lat:8080/cjA3RVpxbVpLZkxUTFVqaWtNZTd6OFFubUhaeWdNSDlGNnYvdER4ZlhPYz0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 2 | AR ❆
+http://zonacero.lat:8080/WG9OQjRXc0FLaUxuYUp5eWZGcnZ1V3RaWHJRcFdPZlU1M3pYL29ycXpwZz0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports + | AR ❆
+http://zonacero.lat:8080/dDRmaDlKbGVHQ1ErNFVxUWpxTjRUWk5XS1hLbUIwUURPTjNlMnVMOHA5az0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports | CO ❆
+http://zonacero.lat:8080/V3NKeEhVSDViTGpmWWZwWm9TQ05LRGt0Um5GRmxFd1R0VHlaMCtBRHZ1cz0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports + 2 CO ❆
+http://zonacero.lat:8080/M0N6ZVFVRHdZMzNMcDNOV253RG40UTh4WkZldVdOMjF2ZEltcEJSTjBoaz0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",✦●✦ CHILE DSPORTS ✦●✦
+http://zonacero.lat:8080/VVhmc1FJUHVld2VEV1FpUG44WTlDQmJId3lBWDZ6eW56Z202T0JQQTd1dz0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 1 | CL ❆
+http://zonacero.lat:8080/bWE4SGlTb3g3aUh6MHlUbWtvbktYWjVoY3RqL2czQUVrenprQnlUL0JHVT0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 2 | CL ❆
+http://zonacero.lat:8080/cVZaazdiMkViK1pkK0ZLOGVGMHpxTUVhZG55aUN0VmRDUitmNk1qdWt5QT0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports + | CL ❆
+http://zonacero.lat:8080/bVl2V20xazQxTWx0RGd6NWV0V0g5Qk5NQUpWOGU2ZzFtWFVpSmNRVTBFQT0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",✦●✦ ECUADOR DSPORTS ✦●✦
+http://zonacero.lat:8080/dnk3UTZ6MW8yT1UvRU9KQUtWVlNyZ09vWWRJTThqSjhYNlhUcWJNdnFaWT0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 1 | EC ❆
+http://zonacero.lat:8080/Z2NKT1FCbjZnQTFRNE94dURQVEorRERCUTA3d282azR5RHNMZ25uNTRTYz0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 2 | EC ❆
+http://zonacero.lat:8080/OUNEY0hMWlJsNTMreWZOMEFIZGtsSXpuQTlRMEF3di9YYjFWaVhTMCsrUT0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports + | EC ❆
+http://zonacero.lat:8080/OTd6R2R6Q3RKK2UxWkxiSFJGOC90bjhzWGx5UVRIL0liN2I2ekhlYThBST0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports  1 | PE ❆
+http://zonacero.lat:8080/WUhjb2FmRlYyWk9yV2JYM2V0QmZsTkJtTDMxaE5IZGVRakhUWm05MHpERT0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 2 | PE ❆
+http://zonacero.lat:8080/ZXp6bGJVRG15eDBZUkdpSWJtQ2ZWL1dHcjJ3blYvNmZtcE1FbWkrR0Rhcz0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 1 ❆
+http://zonacero.lat:8080/dkRJbHpkQ3pHMTBFRlprSys0TG1YTE02Qkt0M2wxY2RzN3RNcWFGdTlNST0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 2
+http://zonacero.lat:8080/NVd1WWJzc1JkRmNEejR5UWQ1SDRkb2d6ZEJhTnRFbUZQYUdZd0tyU3JvND0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports + ❆
+http://zonacero.lat:8080/R1ljYnM0aVdxNlY0NldPUXlSaHBGdkVFK2dCdUgzTU1jTWQwY21DcUpaTT0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSPORTS  Uruguay
+http://zonacero.lat:8080/c0dIalM2TFo2eW5mbnBmUlNNd2RZWVdxa2d3NUhnSk1vM0dLdUVkUTcvcz0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports Fight ❆
+http://zonacero.lat:8080/ak01WHgvakRLM0dyZDJTRnV4dzNYcU5uQ0Mrd01jcFQ4a1FCRlcyTjM1WT0
+#EXTINF:-1 group-title="⚽ |  DSPORTS",DSports 2 | AR ❆
+http://zonacero.lat:8080/YW0rOURORnBkTzJWaGRqRGtsWmtjbUVxZ2cxcW5lb2VPUjVnVnNmbXJ6TT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN HD
+http://zonacero.lat:8080/MWVKblZoRXBsMURhVVNnREtVMlNYQUU0bUFuY0MvcXl4WWYwdEkzcUZ3ND0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN SD
+http://zonacero.lat:8080/N3hqZzlFN2lLd2l2L2RieTFhdUozU3hWOFcrT1ZSL1dQNXlUbXkreEp6ND0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 2 HD
+http://zonacero.lat:8080/VHF2aTR6NjMvbkdrMVNPUitQVzF6NE9hTFlNMUM0TkF6S2l5RFBxdzN2QT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 2 SD
+http://zonacero.lat:8080/djN5SzV1VW5NMncwcnZmaXdKZUszMXpqQTZYcjgySXdjM29TcEgrSlI0Yz0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 3 HD
+http://zonacero.lat:8080/V0JEUXArN1VlekNsazNIU1QwV2ZsajNpUlpzc3NoVVg4ODNSNVZyZk51Yz0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 3 SD
+http://zonacero.lat:8080/Y1YvVVVhNjRDeHJ6c092WWNvSnVUcU9ienBWeFcveEl3b0xrNTdCbklFRT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 4 HD
+http://zonacero.lat:8080/WjZ5OFVIRDdTemJUT3FyMVNGZTU1VmEwVkpCZVBDUGdLMnRIeC9oY2dqYz0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 4 SD
+http://zonacero.lat:8080/TDNKczFJUDdlQlFUZ1FrMytuSW5qeEhMTTRKQnRQdGM2ODdUMWJiU0Izcz0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 5 HD
+http://zonacero.lat:8080/ZFdLTWI5bVFGK3NJR2hyaWEwejJlRllQNjV0cTlMWTM1QTZ4U3NEL05lUT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 5 SD
+http://zonacero.lat:8080/dlZVemx6L3pBUkZIdGFQUWt2Y2g5K0l2NjRmT0xDMDdNeXI5SGFQbXZhcz0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 6 HD
+http://zonacero.lat:8080/bnA5cUgxbm0xVm40VXAyODRlTUhwNGdLVHRleDhpVlJzTEhUNm91OFIvTT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 6 SD
+http://zonacero.lat:8080/cktPclQ0U2g4Si9scmFYZ2tGdGUvdTY5U3lTRmN1ZDBwNGF3Mjljc29FUT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 7 HD
+http://zonacero.lat:8080/WmhGY1NUQzBTUVVLUEZ0WVozZjJXa01DM1Jmbk5wc2djUDQwa1Vya3NFcz0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 7 SD
+http://zonacero.lat:8080/RTN2MXdQMm00YWdSa01PQTB2bmxVNnUwYm5SS0lVU1EzbXVzblE2bDFyWT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN PREMIUM OPC 1
+http://zonacero.lat:8080/Z1lESFRSNE5xYlpoZTlQOTBJRmFnS2g0K1UralAxSHIrVndPSHFLaGp0TT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN PREMIUM HD
+http://zonacero.lat:8080/aU5Hdm56RHBqNnVwZWVNVEhWM2ZVZDZ6S2ZDWCtoeWhWa3NFZTFtQmYvVT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",MX: ESPN HD
+http://zonacero.lat:8080/VUN2dlhscWZIRTBMZEJyZm1iTkprMDhwWUZGeGM1bmhOSThDU1lBRTJNMD0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN MEXICO SD
+http://zonacero.lat:8080/OFB0ZnhnYmhYT0syRVNjZUNtTVc1Q2RqWGtneVhibHBJcEtENHhRaHY5az0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",MX: ESPN 2
+http://zonacero.lat:8080/QTV6ZTVSNmtxTnhPZDlLNmxDQmNJSG0wOEdWZDdoL0xLelo5TWtzWFdiYz0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN 2 | MX ❆
+http://zonacero.lat:8080/WFpjZmRkQWhoSmI0L2FiaEd2TFppdTBSc2NVTHZvOGpYN213UFRjVFBtaz0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN Mexico 3 HD
+http://zonacero.lat:8080/MXlPeWNJWVM3WjErVkRaam9hb3BhWldVQ1BiZlM4TkpYVFM5UDByVUJxWT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN  3 SD
+http://zonacero.lat:8080/VXI5ZkZTY0t4S2dUY1BiL1J6NGlPc29Nb1QybytBaUV2bmNvSHlqOEFMUT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN Brasil
+http://zonacero.lat:8080/QlNDZmpuUXp1K3Z0TDArd0pMbjBPR3F1WXNjcThSNjdBa1lFZDZhdEsvQT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN Brasil 2
+http://zonacero.lat:8080/bDVyQmxBb2lnWFJpT05KdFlIZ1dIZVdtWEVaVCs5WVZ5TUNSckR6b1p1OD0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN Brasil 3
+http://zonacero.lat:8080/b0lDU0hBczJNS1drMEJJUy9LSEFEYTRCUWNoUnFLS2tKVERBdjhnZVV3QT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",MX :ESPN 3
+http://zonacero.lat:8080/Z3p3NmNHS1V5cGdoNGJYbjFhb0pwUHFlcG9jTTF3aGlWNEtmSm5ha0gxWT0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN DEPORTES 1 - USA
+http://zonacero.lat:8080/S3VmS0pxYzFyU3d1ODVzSEwvL1kxMHlvbWQ1dTVUWnNlYmtvRnU3c0hJST0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN DEPORTES 2-USA
+http://zonacero.lat:8080/LzhOb3VKMTRrbUpaWXMxeFhkVHNiS1JtYVdFR0hUSzdNZFVXbHcrQ25NST0
+#EXTINF:-1 group-title="⚽ | ESPN PREMIUM",ESPN extra
+http://zonacero.lat:8080/WVF0SnMyVXhQUjFRY3NIcXVJT2FqbUtqSDNNYWZMcENuOHJ3d2RDU2krST0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports | AR ❆
+http://zonacero.lat:8080/T1V1d2V4NVZnYmZROFFwRmg5YS9WVk12NW5qaGhUY0hhVkhHSlcrdEpmUT0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports 2 | AR ❆
+http://zonacero.lat:8080/VWNIU2hxOTJVeEdkcUxwOTlqM28zK09pbkFlWlgwcDkzUHpNSTN3RWxrZz0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports 3 | AR ❆
+http://zonacero.lat:8080/QjFYUDlVUlcyQ1lQbkxpN0doampJSlFsRFBNSzFlUlFXaUNYS2dxY2JHaz0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",PL | FOX Premium HD
+http://zonacero.lat:8080/dVpPSnpXci94NTlTVGdZakpIeEtmVFlqV1ZRaVdYa011NlREU1hQY0NYST0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports 1 | MX ❆
+http://zonacero.lat:8080/MFM2QWxtOTkvYy9vVXk1cWJxT01SQ2RQeHoxMFNwVEdZTlA3SkFrdXBwST0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports 2 | MX ❆
+http://zonacero.lat:8080/VnFxaFpxMkZ0amdIZTR1eGx6R3Y4dzhJc1QxamptdDJJamgybUhqNWptUT0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports 3 | MX ❆
+http://zonacero.lat:8080/VjFTZ0xTUmloWXZtQklrUGVMZkRYSDJmRzJmUHFiOUJwQm9LaDdadUhqTT0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports 2 | CL ❆
+http://zonacero.lat:8080/T1UvTHo1cjZsa1kzdXk1bnQ5bWZFeW9pRm94RThlL2xzN0dES3NqeGI3Yz0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports 3 | CL ❆
+http://zonacero.lat:8080/Z0FOSElLM3dwMGJZeTE1M2JiNk9pNkZQb1JNSHBkWmFVZzdyZms0RTIvbz0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports | CL ❆
+http://zonacero.lat:8080/Ylh4emZ1bVVoWFdCMGVVdDNMbEkyQ0tRQVhkbEZtbTNkUnZkVGNKUUhxUT0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports 3 | PE ❆
+http://zonacero.lat:8080/cFlwaFhRVnR6blFpSVpnRmhVR0REUkRmZFQvWE5xeTRxK2pSUXVubmJ0az0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",FOX Sports | PREMIUM
+http://zonacero.lat:8080/ZTJPRTV1MGR6R1JOK292aFZSaG5nT3loTVlEYnNrL2g5b2RIRFlZbUVkZz0
+#EXTINF:-1 group-title="⚽ | FOX SPORTS",Fox Sports 2 | 2MB LAT ❆
+http://zonacero.lat:8080/WVl3VmpHS1N6NHByOENtU01sOVc0dUl6S3k5SW5FbFljTWQ5OUZ1VTVyZz0
+#EXTINF:-1 group-title="⚽ | DAZN",DAZN LA LIGA
+http://zonacero.lat:8080/ME9UYmJMSUU5QUd4WmNSOHV1OUgzZUgraEUxZVZIaE84Tldtdm1hWUdmTT0
+#EXTINF:-1 group-title="⚽ | DAZN",DAZN 1 HD (B)
+http://zonacero.lat:8080/S013ZWJUYXlPdjVZVEw5ZjViTER3T2hjdUd3SEdweDFEZWFaUU9TZ21QUT0
+#EXTINF:-1 group-title="⚽ | DAZN",DAZN 2 FHD
+http://zonacero.lat:8080/aWtqWEdwRllKTEZ2dVpiMEJZYndZWU1aU3AySlFRQ2lZck9DN1NBNlhkMD0
+#EXTINF:-1 group-title="⚽ | DAZN",DAZN 3
+http://zonacero.lat:8080/Z0pnMUxBR2FQZFZZclRvT3lRM09YY0xDM0x6eHVHay85eGZBcGRMdzRXVT0
+#EXTINF:-1 group-title="⚽ | DAZN",ES: DAZN F1
+http://zonacero.lat:8080/RjVVN0V3VUVneW5ORGVtK1lxY2hpNndIZVRYUzBuRTlUaTZYek51Q2tYWT0
+#EXTINF:-1 group-title="⚽ | DAZN",DAZN F1 FHD (B)
+http://zonacero.lat:8080/OXNOeVV4Y2thYkpNN01oK0pEVk1UenBqQVE0TUNMWU5iUzhhRnp5RDRiYz0
+#EXTINF:-1 group-title="⚽ | DAZN",ES: DAZN 4
+http://zonacero.lat:8080/aTFMa0dDM3VzM1pHUHBtSHRIWTRiejAyendxeUoyZzNadVVVNjc3Z1pXRT0
+#EXTINF:-1 group-title="⚽ LIGA HYPERMOTION ▶️",HYPERMOTION 2 HD
+http://zonacero.lat:8080/bVBndHFmSnRLNlNqU2dpS2ZyNmR4WWNZME5waUVvUUlMZ2tyeFppUHdqcz0
+#EXTINF:-1 group-title="⚽ LIGA HYPERMOTION ▶️",ES: LALIGA TV HYPERMOTION
+http://zonacero.lat:8080/c0lBd2xOdXBLRzJzbWpZNmUzSkdHajRKRG0vYzVZUWdkV1NSbEVYbkxzOD0
+#EXTINF:-1 group-title="⚽ LIGA HYPERMOTION ▶️",ES: LALIGA TV HYPERMOTION 2
+http://zonacero.lat:8080/TVhzclUrSlM3T2w3bGovL3NxK0FQb2R4TkNjSTVhSFhaWjFBT3ZnbHc0Zz0
+#EXTINF:-1 group-title="⚽ LIGA HYPERMOTION ▶️",ES: LALIGA TV HYPERMOTION 3
+http://zonacero.lat:8080/aDF5blF0RUEvaThveEJSbGtkM0JQKy9VK2NSQ3ViZVcwSzRMTUhnSEh5ST0
