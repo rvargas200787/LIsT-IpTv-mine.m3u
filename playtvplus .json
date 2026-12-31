@@ -1,0 +1,1892 @@
+[
+  {
+    "title": "Star Channel",
+    "url": "http://138.121.15.230:8081/STAR-CHANNEL/index.m3u8",
+    "duration": 21,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Warner Channel",
+    "url": "https://g10.bemtv.cn/STREAM/450/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "AXN",
+    "url": "http://190.93.224.42/AXN/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Comedy Central",
+    "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Sony Channel",
+    "url": "http://190.93.224.42/SONY-CHANNEL/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "USA",
+    "url": "http://138.121.15.230:8081/USA/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Investigation Discovery",
+    "url": "https://g10.bemtv.cn/STREAM/583/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Universal TV",
+    "url": "http://138.121.15.230:8081/UNIVERSAL-CHANNEL/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "AMC Series",
+    "url": "https://g10.bemtv.cn/STREAM/12268/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "FX",
+    "url": "http://45.235.37.228/fxhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "A&E",
+    "url": "http://45.235.37.228/aehd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TNT Series",
+    "url": "http://138.121.15.230:8081/TNT-SERIES/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TNT Novelas",
+    "url": "http://190.93.224.42/TNT-NOVELAS/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "FLASHBACK",
+    "url": "http://190.60.41.52:25000/play/a05p/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MEMORIAS SERIES",
+    "url": "http://181.225.96.102:8000/play/a025/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TNT",
+    "url": "http://190.93.224.42/TNT/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cinemax",
+    "url": "http://45.235.37.227/cinemaxhd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cineclick",
+    "url": "http://181.78.15.155:9800/play/a0pf",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Xtime Channel",
+    "url": "http://181.78.15.155:9800/play/a0pe",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cinemexicano",
+    "url": "https://g10.bemtv.cn/STREAM/16082/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cinema Platino",
+    "url": "https://g10.bemtv.cn/STREAM/16080/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CINE PREMIUM",
+    "url": "https://g10.bemtv.cn/STREAM/1678/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CINE HISPANO",
+    "url": "http://179.1.14.75:14007/play/a03c/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CINE FAMILIAR",
+    "url": "http://179.1.14.75:14007/play/a03b/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Studio Universal",
+    "url": "http://138.121.15.230:8081/STUDIO-UNIVERSAL/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Europa Europa",
+    "url": "http://138.121.15.230:8081/EUROPA-EUROPA/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Eurochannel",
+    "url": "http://45.5.117.3:4000/play/a03y/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cinema",
+    "url": "https://g10.bemtv.cn/STREAM/22984/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "FMH MOVIES",
+    "url": "http://45.235.37.228/fmhmovie/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "FMH FAMILY",
+    "url": "http://45.235.37.228/fmhfamily/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "REWIND",
+    "url": "http://45.235.37.228/fmhrewind/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MEMORIAS FILM",
+    "url": "http://181.225.96.102:8000/play/a022/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "DHE",
+    "url": "http://45.235.37.228/dhehd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Space",
+    "url": "http://190.93.224.42/SPACE/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "AMC",
+    "url": "http://138.121.15.230:8081/AMC/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Golden",
+    "url": "http://45.235.37.227/goldenhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Golden Plus",
+    "url": "https://g10.bemtv.cn/STREAM/10949/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Golden Edge",
+    "url": "https://g10.bemtv.cn/STREAM/22863/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Golden Premier",
+    "url": "http://45.235.37.227/goldenpremier/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Golden Premier 2",
+    "url": "https://g10.bemtv.cn/STREAM/2224/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Multicinema",
+    "url": "https://g10.bemtv.cn/STREAM/9128/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Multipremier",
+    "url": "https://g10.bemtv.cn/STREAM/481/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cine Latino",
+    "url": "https://g10.bemtv.cn/STREAM/1009/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cinecanal",
+    "url": "http://45.235.37.228/cinecanalhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TCM",
+    "url": "http://138.121.15.230:8081/TCM/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Sony Movies",
+    "url": "http://138.121.15.230:8081/SONY-MOVIES/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Sony Cine",
+    "url": "https://g10.bemtv.cn/STREAM/7688/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Panico",
+    "url": "https://g10.bemtv.cn/STREAM/9127/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "De Pelicula",
+    "url": "https://g10.bemtv.cn/STREAM/526/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "De Pelicula Plus",
+    "url": "http://190.61.114.244:8417/play/a09g/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HBO",
+    "url": "https://streaming.onnethn.com/HBO/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HBO 2",
+    "url": "http://190.93.224.42/HBO-2/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HBO +",
+    "url": "http://190.93.224.42/HBO-PLUS/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HBO Family",
+    "url": "https://g10.bemtv.cn/STREAM/11295/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HBO Signature",
+    "url": "https://g10.bemtv.cn/STREAM/11294/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HBO Mundi",
+    "url": "http://200.7.99.59:8000/play/a0gq/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HBO Pop",
+    "url": "https://g10.bemtv.cn/STREAM/13030/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HBO Xtreme",
+    "url": "http://190.93.224.42/HBO-XTREME/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Universal Cinema",
+    "url": "https://g10.bemtv.cn/STREAM/6594/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Universal Comedy",
+    "url": "https://g10.bemtv.cn/STREAM/9112/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Universal Crime",
+    "url": "https://g10.bemtv.cn/STREAM/9086/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Universal Premiere",
+    "url": "https://g10.bemtv.cn/STREAM/6593/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Universal Reality",
+    "url": "https://g10.bemtv.cn/STREAM/9111/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Babytv",
+    "url": "http://45.235.37.228/babytv/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CANAL INFANTIL",
+    "url": "http://179.1.14.75:14007/play/a03d/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "FMH KIDS",
+    "url": "http://45.235.37.228/fmhkids/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "BitMe",
+    "url": "http://45.235.37.227/bitmehd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cartoon Network",
+    "url": "http://45.235.37.226/cartoonnetworkhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cartoonito",
+    "url": "http://45.235.37.227:80/cartoonito/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Discovery Kids",
+    "url": "http://190.93.224.42/DISCOVERY-KIDS/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Disney Channel",
+    "url": "http://45.235.37.226/disneyhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Disney Junior",
+    "url": "http://45.235.37.228/disneyjrsd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Nickelodeon",
+    "url": "http://190.93.224.42/NICK/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Nick.Jr",
+    "url": "http://45.235.37.228/nickjrsd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Tooncast",
+    "url": "http://45.235.37.228/tooncast/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ESPN",
+    "url": "http://190.93.224.42/ESPN/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ESPN 2",
+    "url": "http://190.93.224.42/ESPN-2/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ESPN 3",
+    "url": "http://190.93.224.42/ESPN-3/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ESPN 4",
+    "url": "http://190.93.224.42/ESPN-4/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ESPN 5",
+    "url": "http://190.93.224.42/ESPN-5/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ESPN 6",
+    "url": "http://190.93.224.42/ESPN-6/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ESPN 7",
+    "url": "http://190.93.224.42/ESPN-7/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Win Sports",
+    "url": "https://bigboss.bemtv.cn/STREAM/413/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Win Sports+",
+    "url": "https://bigboss.bemtv.cn/STREAM/6561/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TNT Sports Premium",
+    "url": "http://45.235.37.228/tntsportshd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Golf Channel",
+    "url": "https://bigboss.bemtv.cn/STREAM/1007/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TyC",
+    "url": "https://g10.bemtv.cn/STREAM/6810/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "DSports",
+    "url": "https://g10.bemtv.cn/STREAM/22647/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "DSports 2",
+    "url": "http://38.190.100.202:8000/play/a05m/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "DSports +",
+    "url": "http://38.210.105.10:8000/play/a0j5/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Discovery Channel",
+    "url": "http://45.235.37.226/discoveryhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TLC",
+    "url": "http://45.235.37.228/tlcsd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Discovery Turbo",
+    "url": "http://190.93.224.42/DISCOVERY-TURBO/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Discovery Science",
+    "url": "https://g10.bemtv.cn/STREAM/9116/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Discovery World",
+    "url": "https://g10.bemtv.cn/STREAM/9653/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Discovery Theater",
+    "url": "https://g10.bemtv.cn/STREAM/580/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Animal Planet",
+    "url": "http://45.235.37.227/animalplanethd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ATLAS",
+    "url": "http://45.235.37.227/atlas/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "National Geographic",
+    "url": "http://190.93.224.42/NAT-GEO/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Love Nature",
+    "url": "http://190.93.224.42/LOVE-NATURE/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "History",
+    "url": "http://190.93.224.42/HISTORY/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "History 2",
+    "url": "http://190.93.224.42/HISTORY-2/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TVAgro",
+    "url": "https://g10.bemtv.cn/STREAM/16074/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Discovery Home & Health",
+    "url": "http://45.235.37.226/hhhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Food Network",
+    "url": "https://g10.bemtv.cn/STREAM/13092/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MTV",
+    "url": "http://45.235.37.228/mtvsd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HGTV",
+    "url": "https://g10.bemtv.cn/STREAM/16081/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Hogar TV",
+    "url": "https://g10.bemtv.cn/STREAM/23471/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "El Gourmet",
+    "url": "http://45.235.37.228/elgourmet/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "E! Entertainment",
+    "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Lifetime",
+    "url": "https://streaming.onnethn.com/LIFETIME/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Adult Swim",
+    "url": "http://45.235.37.228/trutvhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Las Estrellas",
+    "url": "http://45.235.37.227/lasestrellashd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telenovelas",
+    "url": "http://138.121.15.230:8081/TELENOVELAS/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Ve Plus",
+    "url": "http://181.225.189.6:4000/play/a01t",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Clic",
+    "url": "https://g10.bemtv.cn/STREAM/16072/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Azteca Internacional",
+    "url": "https://g10.bemtv.cn/STREAM/22985/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TV Corazon Azteca",
+    "url": "https://g10.bemtv.cn/STREAM/22986/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ANIMOTION",
+    "url": "http://190.60.41.52:25000/play/a03k/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MEMORIAS TOONS",
+    "url": "http://181.225.96.102:8000/play/a026/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "RCN Novelas",
+    "url": "http://45.235.37.227/rcnnovelas/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telemundo Internacional",
+    "url": "http://45.235.37.228/telemundosd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Pasiones",
+    "url": "http://190.93.224.42/PASIONES/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Sun Channel",
+    "url": "http://45.235.37.228/sunchannelhd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CNN en Espa ol",
+    "url": "https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "NTN24",
+    "url": "http://45.235.37.227/ntn24/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Cablenoticias",
+    "url": "http://181.78.211.244:8005/play/a09u/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CNN Chile",
+    "url": "http://45.235.37.227/cnnchilehd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "24 Horas Chile",
+    "url": "http://45.235.37.228/24horashd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telesur",
+    "url": "https://streaming.onnethn.com/TELESUR/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Hispan",
+    "url": "https://streaming.onnethn.com/HISPAN_TV/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Deutsche Welle",
+    "url": "http://138.121.15.230:8081/DW/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "France 24",
+    "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Fox News",
+    "url": "http://138.121.15.230:8081/FOX-NEWS/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "BBC World News",
+    "url": "https://g10.bemtv.cn/STREAM/399/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "RT en Espa ol",
+    "url": "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Euronews en Espa ol",
+    "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "HTV",
+    "url": "http://138.121.15.230:8081/HTV/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Mi Gente",
+    "url": "https://byecableiptvnew3.ddns.net/ENVIVOMIGENTE/video.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Rumba TV",
+    "url": "http://181.78.15.155:9800/play/a01j",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telenostalgia",
+    "url": "https://g10.bemtv.cn/STREAM/9130/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "La Kalle",
+    "url": "http://200.7.99.59:8000/play/a0md/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "KIZZI",
+    "url": "http://181.225.96.102:8000/play/a01x/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Zona Latina",
+    "url": "https://g10.bemtv.cn/STREAM/334/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "V a X",
+    "url": "https://g10.bemtv.cn/STREAM/333/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MI MUSICA REGGAETON",
+    "url": "http://179.1.14.75:14007/play/a03i/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MI MUSICA ROMANTICA",
+    "url": "http://45.226.205.96:48000/play/a0fa/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MI MUSICA SALSA",
+    "url": "http://45.226.205.96:48000/play/a0f9/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MI MUSICA POPULAR",
+    "url": "http://179.1.14.75:14007/play/a03h/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MI MUSICA HITS",
+    "url": "http://179.1.14.75:14007/play/a03f/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MI MUSICA KPOP",
+    "url": "http://179.1.14.75:14007/play/a03g/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MEMORIAS CLASSIC",
+    "url": "http://181.225.96.102:8000/play/a020/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MEMORIAS CORAZON",
+    "url": "http://181.225.96.102:8000/play/a021/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MEMORIAS TROPICAL",
+    "url": "http://181.225.96.102:8000/play/a024/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CONTACTO LATINO",
+    "url": "http://181.225.96.102:8000/play/a023/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Tu Musica",
+    "url": "https://edge.essastream.com/ltpmusictv/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Concert Channel",
+    "url": "https://g10.bemtv.cn/STREAM/1679/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telehit",
+    "url": "http://45.235.37.227/telehithd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telehit Musica",
+    "url": "http://45.235.37.227/telehitmusicahd/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Bethel",
+    "url": "http://187.102.210.46/BETHEL/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "El Sembrador",
+    "url": "http://181.79.87.132:8000/play/a0bk/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Enlace",
+    "url": "http://138.121.15.230:8081/ENLACE/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "EWTN",
+    "url": "http://200.7.99.59:8000/play/a0j3/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TV Familia",
+    "url": "https://59d39900ebfb8.streamlock.net/tvfamilia_480p/tvfamilia_480p/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CMB Television",
+    "url": "https://cdn1.cmbcolombia.tv/bethesda/chunks.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Playboy",
+    "url": "https://streaming.onnethn.com/PLAYBOY/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Venus",
+    "url": "https://streaming.onnethn.com/VENUS/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TV+",
+    "url": "http://45.235.37.228/tvmashd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "La Red",
+    "url": "http://45.235.37.227/laredhd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TVN",
+    "url": "http://45.235.37.227/tvnhd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "MEGA",
+    "url": "http://45.235.37.227/megahd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "CHV",
+    "url": "http://45.235.37.227/chvhd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Canal 13",
+    "url": "http://45.235.37.227/canal13hd/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Caracol",
+    "url": "https://lilac04.pontiscloud.com/ufinet/caracol/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Canal RCN",
+    "url": "https://lilac04.pontiscloud.com/ufinet/rcn/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Canal 1",
+    "url": "http://138.121.15.230:8081/CANAL-UNO/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Se al Colombia",
+    "url": "http://138.121.15.230:8081/SENAL-COLOMBIA/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Canal Institucional",
+    "url": "https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Canal Congreso",
+    "url": "http://181.78.211.244:8005/play/a08a/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Teleantioquia",
+    "url": "https://g10.bemtv.cn/STREAM/22588/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telepacifico",
+    "url": "https://g10.bemtv.cn/STREAM/22590/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telecaribe",
+    "url": "http://138.121.15.230:8081/TELECARIBE/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Canal Capital",
+    "url": "http://181.78.211.244:8005/play/a08f/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Telecaf",
+    "url": "http://138.121.15.230:8081/TELECAFE/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Citytv",
+    "url": "http://138.121.15.230:8081/CITY-TV/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Canal TRO",
+    "url": "https://g10.bemtv.cn/STREAM/1659/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Canal Trece",
+    "url": "https://g10.bemtv.cn/STREAM/22595/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Teleislas",
+    "url": "http://181.78.211.244:8005/play/a08d/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Zoom",
+    "url": "http://138.121.15.230:8081/ZOOM/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Willax",
+    "url": "http://190.93.224.42/WILLAX/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Latina",
+    "url": "http://190.93.224.42/LATINA/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "RPP TV",
+    "url": "http://190.93.224.42/RPP/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Am rica TV",
+    "url": "http://190.93.224.42/AMERICA-TV/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Panamericana",
+    "url": "http://190.93.224.42/PANAMERICANA/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Exitosa",
+    "url": "http://190.93.224.42/EXITOSA/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TV Per",
+    "url": "http://190.93.224.42/TV-PERU/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ATV+",
+    "url": "http://190.93.224.42/ATV-PLUS/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "ATV",
+    "url": "http://190.93.224.42/ATV/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "PBO",
+    "url": "http://190.93.224.42/PBO/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "La Tele",
+    "url": "http://190.93.224.42/LA-TELE/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Global Television",
+    "url": "http://190.93.224.42/GLOBAL/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "USMP TV",
+    "url": "http://190.93.224.42/USMP/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TC Television",
+    "url": "http://157.100.248.242:8080/TCTelevisionHD/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "TVC",
+    "url": "http://157.100.248.242:8080/TVCHD/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "RTS",
+    "url": "http://157.100.248.242:8080/RTSHD/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Teleamazonas",
+    "url": "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Ecuavisa",
+    "url": "https://g10.bemtv.cn/STREAM/11613/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Oromar",
+    "url": "https://stream.oromar.tv/hls/oromartv_low/index.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Gamavision",
+    "url": "https://g10.bemtv.cn/STREAM/719/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  },
+  {
+    "title": "Ecuador TV",
+    "url": "https://g10.bemtv.cn/STREAM/905/playlist.m3u8",
+    "duration": 0,
+    "tvgId": "",
+    "tvgName": "",
+    "tvgLogo": "",
+    "groupTitle": ""
+  }
+]
